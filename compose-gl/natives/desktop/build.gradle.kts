@@ -39,7 +39,7 @@ val prepareSkiaVersionsJson = tasks.register<PrepareSkiaVersionsJson>("prepareSk
 nixNatives {
     libName = "compose-gl"
     libVersion = version.toString()
-    nixFlake = file("flake.nix")
+    flakeDir = layout.projectDirectory
     sourceFiles.from("src", "meson.build", "subprojects.tpl", "nix/skia-config.nix", prepareSkiaVersionsJson)
     showLogs = providers.environmentVariable("CI").orElse("false").map { it != "false" }
 }
