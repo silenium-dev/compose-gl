@@ -44,7 +44,7 @@ conventions-kmp = { id = "dev.silenium.gradle.conventions.kmp", version.ref = "c
 conventions-jvm = { id = "dev.silenium.gradle.conventions.jvm", version.ref = "conventions" }
 conventions-android-application = { id = "dev.silenium.gradle.conventions.android.application", version.ref = "conventions" }
 conventions-android-library = { id = "dev.silenium.gradle.conventions.android.library", version.ref = "conventions" }
-stability-analyzer = { id = "com.github.skydoves.compose.stability.analyzer", version = "0.15.0" }
+stability-analyzer = { id = "com.github.skydoves.compose.stability.analyzer", version = "0.16.0" }
 
 [bundles]
 kotlinx-coroutines-jvm = [
